@@ -16,7 +16,7 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "dev.owliqx.cultivated.Cultivated"
+          "dev.owliqx.cultivated.CultivatedFabric"
         ]
     },
     "depends": {

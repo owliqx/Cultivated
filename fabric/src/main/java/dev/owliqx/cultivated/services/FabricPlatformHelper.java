@@ -1,6 +1,6 @@
-package dev.owliqx.cultivated.platform;
+package dev.owliqx.cultivated.services;
 
-import dev.owliqx.cultivated.platform.services.IPlatformHelper;
+import dev.owliqx.cultivated.services.types.IPlatformHelper;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatformHelper implements IPlatformHelper {

@@ -2,7 +2,7 @@ package dev.owliqx.cultivated;
 
 import net.fabricmc.api.ModInitializer;
 
-public class Cultivated implements ModInitializer {
+public class CultivatedFabric implements ModInitializer {
 
     @Override
     public void onInitialize() {

@@ -1,11 +1,11 @@
-package dev.owliqx.cultivated.platform.services;
+package dev.owliqx.cultivated.services.types;
 
 public interface IPlatformHelper {
 
     /**
-     * Gets the name of the current platform
+     * Gets the name of the current types
      *
-     * @return The name of the current platform.
+     * @return The name of the current types.
      */
     String getPlatformName();
 
