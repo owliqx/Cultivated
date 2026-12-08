@@ -1,5 +1,6 @@
 package dev.owliqx.cultivated;
 
+import dev.owliqx.cultivated.init.CultivatedBlocks;
 import dev.owliqx.cultivated.init.CultivatedItems;
 import dev.owliqx.cultivated.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -28,6 +29,7 @@ public class CommonClass {
             Constants.LOG.info("Hello to cultivated");
         }
 
+        CultivatedBlocks.load();
         CultivatedItems.load();
     }
 }
